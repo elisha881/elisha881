@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Elisha 👋
 
-<!--
-**elisha881/elisha881** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer building clean, responsive websites with **HTML, CSS and JavaScript**, and growing into back-end work with **PHP and MySQL**.
 
-Here are some ideas to get you started:
+## 🛠️ Tech I use
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+Also comfortable with: Python · C++
+
+## 🚀 Projects
+
+- **Portfolio website** (in progress): my personal site with about and contact pages, built with HTML, CSS and JavaScript
+
+_More projects coming soon._
+
+## 🌱 What I'm working on
+
+- Building and publishing my portfolio site
+- Learning PHP & MySQL for back-end development
+- Practising JavaScript every week
+
+## 📫 Get in touch
+
+- Portfolio: _coming soon_
+- Email / LinkedIn: _add yours here_
